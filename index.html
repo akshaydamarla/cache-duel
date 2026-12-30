@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cache Duel · FIFO vs LRU</title>
+<link rel="stylesheet" href="style.css">
+<main>
+  <header>MEMORY LAB &nbsp; / &nbsp; PAGE REPLACEMENT</header>
+  <h1>Cache Duel</h1>
+  <p>Replay one trace under two eviction policies. The leftmost key leaves next.</p>
+  <form>
+    <label>Access trace<input id="trace" value="A B C A D A B A" maxlength="360" required></label>
+    <label>Slots<input id="slots" type="number" min="1" max="8" value="3" required></label>
+    <button>Replay</button>
+  </form>
+  <div class="examples">
+    <button id="anomaly">Try Belady’s anomaly</button>
+    <button id="reset">Reset example</button>
+  </div>
+  <p id="message" role="status"></p>
+  <section id="results"></section>
+</main>
+<script src="cache.js"></script>
+<script src="app.js"></script>
+</html>

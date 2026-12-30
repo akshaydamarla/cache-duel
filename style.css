@@ -1,0 +1,26 @@
+* { box-sizing:border-box }
+body { margin:0; background:#f3f1e9; color:#152f32; font:16px/1.5 system-ui,sans-serif }
+main { max-width:1050px; margin:auto; padding:clamp(18px,5vw,60px) }
+header, label { font:600 .78rem monospace; letter-spacing:.1em }
+h1 { font-size:clamp(3rem,8vw,5.4rem); letter-spacing:-.075em; line-height:1; margin:22px 0 0 }
+form { display:grid; grid-template-columns:1fr 85px auto; align-items:end; gap:12px; margin:30px 0 12px }
+label { min-width:0 }
+input, button { font:inherit; font-size:1rem; padding:12px; border:1px solid #acb8b2; border-radius:6px }
+input { display:block; width:100%; margin-top:8px; height:50px }
+button { background:#123c40; color:white; cursor:pointer; height:50px; padding-inline:24px }
+button:hover { background:#225b50 }
+.examples button { background:none; color:inherit; padding:4px 0; height:auto; border:0; text-decoration:underline; margin-right:20px; font-size:.92rem }
+#message { margin:26px 0 14px; font-weight:600 }
+section { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px }
+article { background:white; padding:18px; border:1px solid #cbd1c9; border-radius:12px }
+h2 { margin:0 0 14px; font-size:1.25rem }
+table { width:100%; font: .92rem monospace; border-collapse:collapse; text-align:left; overflow-wrap:anywhere }
+td, th { border-top:1px solid #dbe3df; padding:10px 4px; white-space:pre-wrap }
+th { color:#526760 }
+.hit { color:#006349 }
+.miss { color:#a13d17 }
+@media(max-width:740px) {
+  section { grid-template-columns:1fr }
+  form { grid-template-columns:1fr 75px }
+  form button { grid-column:1/-1 }
+}
